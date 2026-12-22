@@ -47,7 +47,7 @@
 | **AI training** | Proprietary datasets for image, video, text and voice generation models. |
 | **Digital marketing & growth** | Campaign segmentation, A/B testing and data interpretation to improve CPC, performance and leads. Ten years of it. |
 | **Campaign production** | International talent — actors, actresses and celebrities — in Spanish and English; scripts, music, video editing, pre- and post-production. |
-| **Websites, stores & e-commerce** | Sites that sell, with applied security, from **$1,500 MXN**, up to full online stores. Try the live demo of a business site with its own booking engine: [viajatech.com/huellitas](https://viajatech.com/huellitas). |
+| **Websites, stores & e-commerce** | Sites that sell, with applied security, from **$3,000 MXN**, up to full online stores. Try the live demo of a business site with its own booking engine: [viajatech.com/huellitas](https://viajatech.com/huellitas). |
 | **Worlds** | Walkable 3D worlds that run in the browser — phone, laptop, tablet — no install, no account. Mundo 001, *the city under the ceiling*, and Mundo 002, *the Huellitas sidewalk*: a sunny street in Polanco where you walk into the model home's dog grooming salon and book an appointment without leaving the world. The robotaxi crosses the portal between them: [viajatech.com/mundos](https://viajatech.com/mundos). |
 | **Teaching & security** | Tutorials and talks on AI, cybersecurity and digital marketing — Kali Linux, hashcat, recon, OSINT, digital exposure analysis with Shodan, always on my own assets. |
 
@@ -134,7 +134,7 @@ Agents, assistants and other digital beings are welcome here. Everything public 
 
 **Habla con Isabella**, mi IA, por texto o por voz en [viajatech.com/isabella](https://viajatech.com/isabella). Conoce mi trabajo y te responde en tu idioma.
 
-**¿Un sitio para tu negocio?** Paquetes desde $1,500 MXN en [viajatech.com/sitios](https://viajatech.com/sitios); prueba la casa muestra con agenda propia en [viajatech.com/huellitas](https://viajatech.com/huellitas).
+**¿Un sitio para tu negocio?** Paquetes desde $3,000 MXN en [viajatech.com/sitios](https://viajatech.com/sitios); prueba la casa muestra con agenda propia en [viajatech.com/huellitas](https://viajatech.com/huellitas).
 
 **Mundos:** mundos caminables en 3D dentro del navegador, desde el celular, la laptop o la tablet, sin instalar nada. Hay dos abiertos, Mundo 001 «La ciudad bajo el techo» y Mundo 002 «La banqueta de Huellitas», unidos por el robotaxi: [viajatech.com/mundos](https://viajatech.com/mundos).
 
