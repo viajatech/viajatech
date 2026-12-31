@@ -71,6 +71,7 @@ SECTIONS = {  # archivo → (número, título)
 BUTTONS = {  # archivo → etiqueta
     "viajatech": "VIAJATECH.COM",
     "viajatech-xyz": "VIAJATECH.XYZ",
+    "viajatech-store": "VIAJATECH.COM/STORE",  # la tienda, desde el 30-dic-2026; el de arriba se queda por las ligas viejas
     "jettrendy": "JETTRENDY.COM",
     "email": "EMAIL",
     "youtube": "YOUTUBE",
